@@ -19,6 +19,8 @@ public class PasswordValidate {
 			 
 			 System.out.println(pwd+ " is not a valid password ");
 	 }
+	 
+	 sc.close();
 }
 	
 	

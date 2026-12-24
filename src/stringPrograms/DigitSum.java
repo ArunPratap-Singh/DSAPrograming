@@ -14,6 +14,8 @@ public class DigitSum {
 		int sum = getDigitSum(s);
 		
 		System.out.println("Sum is: " +sum);
+		
+		sc.close();
 	}
 	
 	public static int getDigitSum(String s) {
